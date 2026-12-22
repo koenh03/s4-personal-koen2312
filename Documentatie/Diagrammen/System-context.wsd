@@ -1,0 +1,9 @@
+@startuml
+
+:Brandweerman: --> (Robot) : \n\nBesturen
+:Robot: --> (Brandweerman) : Data van Robot
+:Robot: --> (Vuur): Water
+
+"Blus robot" as (Robot)
+
+@enduml

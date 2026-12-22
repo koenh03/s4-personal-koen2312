@@ -1,0 +1,24 @@
+@startuml
+
+
+start
+
+:Robot word gecalibreert en aangesloten op water;
+:Bestuurder bestuurt de robot naar vuur toe;
+:Bestuurder richt de spuit kop naar het vuur;
+:Bestuurder activeert de spuit kop om de brand te blussen;
+
+
+repeat
+    :Bestuurder kijkt of de brand geblust is;
+
+repeat while (Is de brand geblust?) is (nee) not (ja)
+
+:Brand is geblust;
+:Water van de spuit kop kan uit;
+:De bestuurder rijd de robot weg;
+:De bestuurder haalt de slang van de robot er af;
+
+stop
+
+@enduml

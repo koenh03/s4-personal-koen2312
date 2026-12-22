@@ -1,0 +1,6 @@
+@startuml
+title Spuit
+
+Bob --> alice
+
+@enduml
